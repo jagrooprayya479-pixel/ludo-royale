@@ -1,11 +1,10 @@
-const CACHE = 'ludo-royale-v1';
+const CACHE = 'ludo-royale-v2';
 const FILES = [
   './',
   './index.html',
   './manifest.webmanifest',
   './icon-192.png',
-  './icon-512.png',
-  './icon-512-maskable.png'
+  './icon-512.png'
 ];
 
 self.addEventListener('install', e => {
