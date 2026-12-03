@@ -6,7 +6,6 @@
 <meta name="theme-color" content="#2a55c8">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#2a55c8;--bg2:#2f61dc;--gold:#f5c400;--ink:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -790,5 +789,5 @@ size();seed();bgUI();draw();if(!still)requestAnimationFrame(loop);
 function bstUI(){$('bst').innerHTML=BST.map((x,i)=>`<button data-i="${i}" class="${i===BSI?'on':''}">${x.n}</button>`).join('')}
 $('bst').onclick=e=>{const b=e.target.closest('button');if(!b)return;BSI=+b.dataset.i;try{localStorage.setItem('lr-bs',BSI)}catch(_){}applyTheme(cur);bstUI();SFX.buy()};
 act=[0,1,2,3];bstUI();applyTheme(cur);pickUI();seats();showCoins();dailyUI();sndUI();ui();
-</script><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}</script>
+</script><script>if("serviceWorker"in navigator){window.addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})})}</script>
 </body></html>
